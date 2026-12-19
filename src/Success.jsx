@@ -39,11 +39,8 @@ export default function Success() {
             <path d="M19 37 10 30 M38 18 33 8 M125 20 131 10 M141 38 151 32 M141 123 151 131 M18 122 9 129" />
           </g>
         </svg>
-        <h1>Mesajul tău este pregătit!</h1>
-        <p>
-          Mulțumim că vrei să ajuți. Apasă „Trimite” în aplicația de e-mail
-          pentru ca mesajul să ajungă la Hospice Emanuel.
-        </p>
+        <h1>Mulțumim că vrei să ajuți!</h1>
+        <p>Sprijinul tău poate aduce îngrijire și confort pacienților și familiilor lor.</p>
         <a className="btn" href="./">
           Înapoi la pagina principală <ArrowRight size={19} />
         </a>
@@ -72,7 +69,7 @@ export default function Success() {
             }
           }}
         >
-          Nu s-a deschis aplicația? Revino la formular
+          Revino la formular
         </a>
       </div>
     </section>

@@ -44,26 +44,7 @@ export default function Contact() {
       setStatus("Completează numele și mesajul.");
       return;
     }
-    const body = [
-      message,
-      "",
-      name,
-      data.get("company")?.trim(),
-      `E-mail de contact: ${data.get("email")}`,
-      data.get("phone").trim(),
-    ]
-      .filter((line) => line !== undefined)
-      .join("\r\n")
-      .trim();
-    window.location.href =
-      "mailto:" +
-      address +
-      "?subject=" +
-      encodeURIComponent("Hospice Emanuel – " + types[type]) +
-      "&body=" +
-      encodeURIComponent(body);
-    // Allow the browser to hand off the draft before navigating.
-    window.setTimeout(() => window.location.assign("./succes.html"), 450);
+    window.location.assign("./succes.html");
   }
   return (
     <section className="journey" id="formular">
