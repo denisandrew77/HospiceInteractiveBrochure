@@ -1,0 +1,17 @@
+import { defineConfig } from "vite";
+
+export default defineConfig({
+  build: {
+    rollupOptions: {
+      input: [
+        "index.html",
+        "contact.html",
+        "succes.html",
+        "sponsor.html",
+        "donator.html",
+        "calculator-donator.html",
+        "partener.html",
+      ],
+    },
+  },
+});

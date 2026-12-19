@@ -1,0 +1,366 @@
+.company {
+  background: white;
+  color: var(--ink);
+  padding: 26px 0 clamp(40px, 5vw, 76px);
+}
+.company-back {
+  font-size: 15px;
+  color: var(--accent-text);
+}
+.company-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 6%;
+  align-items: center;
+  margin-top: 32px;
+}
+.project-links small {
+  color: var(--accent-text);
+}
+.company h1 {
+  font-size: clamp(38px, 4.1vw, 65px);
+  line-height: 1.08;
+  letter-spacing: -0.043em;
+  text-wrap: balance;
+  margin: 18px 0;
+}
+.company p {
+  color: #485c66;
+  line-height: 1.55;
+}
+.company .btn,
+.estimate .btn {
+  margin-top: 24px;
+}
+.project-links {
+  display: grid;
+  gap: 16px;
+}
+.project-links a {
+  border: 1px solid #eee6da;
+  border-top: 4px solid var(--orange);
+  border-radius: 22px;
+  padding: clamp(18px, 2vw, 32px);
+  background: white;
+  box-shadow: 0 12px 32px #173a4b0d;
+  transition: 0.2s;
+}
+.project-links a:hover,
+.project-links a:focus-visible {
+  border-color: var(--orange);
+  background: var(--cream);
+}
+.project-links a > div,
+.budget [role="group"],
+#limits {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.project-links svg {
+  flex: none;
+  color: #c46600;
+}
+.project-links svg:last-child {
+  margin-left: auto;
+}
+.project-links h2,
+.estimate h3 {
+  font-size: clamp(20px, 1.7vw, 26px);
+  letter-spacing: -0.03em;
+  margin: 0;
+}
+.project-links p {
+  margin: 10px 0;
+  font-size: 16px;
+  font-weight: 500;
+}
+.company-calc {
+  padding: clamp(40px, 5vw, 72px) 0 24px;
+  background: var(--paper);
+}
+.company-calc h2 {
+  margin-top: 12px;
+}
+.company-calc .company-grid {
+  padding: clamp(22px, 3vw, 40px);
+  background: white;
+  border-radius: 26px;
+  box-shadow: 0 12px 40px #173a4b09;
+}
+.budget {
+  min-width: 0;
+}
+.budget [role="group"] {
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.budget button {
+  background: white;
+  border: 1px solid #c9d2d5;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 750;
+  padding: 10px 13px;
+}
+.budget button:hover {
+  border-color: var(--orange);
+}
+.budget [aria-pressed="true"] {
+  color: white;
+  background: var(--ink);
+  border-color: var(--ink);
+}
+.budget label {
+  display: block;
+  font-weight: 700;
+  margin: 26px 0 4px;
+}
+.euro-field {
+  font-size: clamp(32px, 3vw, 46px);
+  font-weight: 800;
+}
+.euro-field input {
+  width: 7.5ch;
+  background: var(--paper);
+  border: 0;
+  border-radius: 10px;
+  padding: 0 10px;
+}
+.budget input[type="range"] {
+  width: 100%;
+  margin: 16px 0 0;
+  accent-color: #c46600;
+}
+#limits {
+  justify-content: space-between;
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+.estimate {
+  background: var(--cream);
+  padding: clamp(20px, 2.2vw, 32px);
+  border-radius: 20px;
+}
+.estimate strong {
+  font-size: 48px;
+  line-height: 1.35;
+  color: var(--accent-text);
+}
+.estimate p,
+.calc-note {
+  font-size: 15px;
+}
+.estimate b {
+  float: right;
+}
+.funding-track {
+  height: 10px;
+  background: #e5ddce;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 18px 0;
+}
+.funding-track span {
+  display: block;
+  min-width: 2px;
+  height: 100%;
+  background: var(--orange);
+}
+.excess {
+  margin-top: 12px;
+}
+.calc-note {
+  margin-top: 16px;
+}
+details.recognition {
+  background: var(--paper);
+  margin: 0;
+  max-width: none;
+  padding: 0 6% 40px;
+  text-align: center;
+  font-size: 16px;
+}
+.recognition article {
+  text-align: left;
+}
+@media (max-width: 850px) {
+  .company-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 30px;
+  }
+  .estimate b {
+    float: none;
+    display: block;
+  }
+  .budget button {
+    font-size: 13px;
+    padding: 9px;
+  }
+  .company .btn,
+  .estimate .btn {
+    padding: 14px 16px;
+    font-size: 14px;
+    gap: 8px;
+  }
+}
+.company-calc .partner-card {
+  padding: clamp(20px, 2vw, 30px);
+  min-height: 205px;
+  gap: 16px;
+}
+.partner-card h3 {
+  font-size: clamp(24px, 2.2vw, 34px);
+  letter-spacing: -0.04em;
+  line-height: 1.12;
+  color: #ffce80;
+  margin: 0;
+}
+.partner-card .care-copy p {
+  margin-top: 12px;
+  color: white;
+}
+@media (min-width: 601px) {
+  .partner-card .care-art {
+    width: clamp(72px, 7vw, 100px);
+  }
+}
+@media (max-width: 600px) {
+  .company-calc .partner-card {
+    justify-content: flex-start;
+    gap: 12px;
+  }
+  .partner-card .care-art {
+    position: relative;
+    align-self: flex-start;
+    inset: auto;
+  }
+  .company-calc .company-grid {
+    padding: 16px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .partner-card .care-copy {
+    animation: appear 0.32s ease-out;
+  }
+}
+
+.sponsor-mobile-action {
+  display: none;
+}
+@media (max-width: 850px) {
+  .company-calc {
+    padding-top: 22px;
+    scroll-margin-top: 12px;
+  }
+  .company-calc h2 {
+    font-size: clamp(26px, 5vw, 36px);
+    margin-top: 0;
+  }
+  .company-calc .company-grid {
+    margin-top: 18px;
+    gap: 14px;
+  }
+  .budget label {
+    margin-top: 14px;
+    font-size: 15px;
+  }
+  .euro-field {
+    font-size: 32px;
+  }
+  .budget input[type="range"] {
+    margin-top: 10px;
+  }
+  #limits {
+    margin-bottom: 14px;
+    font-size: 12px;
+  }
+  .company-calc .partner-card {
+    min-height: 0;
+    padding: 20px;
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+  }
+  .partner-card .care-copy {
+    flex: 1;
+  }
+  .partner-card .care-copy p {
+    font-size: 14px;
+    line-height: 1.45;
+    margin-top: 8px;
+  }
+  .partner-card h3 {
+    font-size: 24px;
+  }
+  .partner-card .care-art {
+    position: relative;
+    inset: auto;
+    align-self: center;
+    width: 54px;
+    order: -1;
+  }
+  .partner-card .care-art svg {
+    width: 30px;
+    height: 30px;
+  }
+  .partner-card .care-art:before,
+  .partner-card .care-art:after {
+    display: none;
+  }
+  .estimate {
+    padding: 18px;
+  }
+  .estimate strong {
+    font-size: 36px;
+  }
+  .estimate p {
+    font-size: 14px;
+  }
+  .funding-track {
+    margin: 12px 0;
+  }
+  .estimate .btn {
+    margin-top: 8px;
+  }
+  .sponsor-mobile-action {
+    display: block;
+    position: fixed;
+    inset: auto 0 0;
+    z-index: 10;
+    padding: 10px 5% max(10px, env(safe-area-inset-bottom));
+    background: #fffffff5;
+    border-top: 1px solid #e8dfd1;
+    box-shadow: 0 -8px 26px #173a4b12;
+  }
+  .sponsor-mobile-action .btn {
+    width: 100%;
+    justify-content: center;
+    padding: 13px 10px;
+    font-size: 14px;
+    gap: 8px;
+  }
+  .sponsor-mobile-action span {
+    margin-left: auto;
+    font-size: 13px;
+  }
+  body[data-page="sponsor"] {
+    padding-bottom: 84px;
+  }
+}
+@media (max-width: 370px) {
+  .company-calc .partner-card {
+    padding: 16px;
+    gap: 12px;
+  }
+  .partner-card .care-art {
+    width: 40px;
+  }
+  .sponsor-mobile-action span {
+    display: none;
+  }
+}
+.budget button:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
